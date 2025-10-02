@@ -1,0 +1,6 @@
+[submodule "Exercise 2/Astronaut"]
+	path = Exercise 2/Astronaut
+	url = https://github.com/Meetpatel5268/Astronaut-Schedule-Organizer
+[submodule "Exercise 2/Mars Rover"]
+	path = Exercise 2/Mars Rover
+	url = https://github.com/Meetpatel5268/Mars-Rover
